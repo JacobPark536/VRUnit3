@@ -1,0 +1,640 @@
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+    <script src="rocket.js"></script>
+    <script src="ufo.js"></script>
+    <script src="buildings.js"></script>
+    <script src="script.js"></script>
+
+  </head>
+  <body>
+    <a-scene>
+      
+
+<a-entity id="vehicle" position="5 0.05 0" rotation="0 90 0">
+   <a-box wireframe=true position="0 0 0" rotation="0 0 0">
+      <a-torus position="0 1 -7.5" radius="0.75" color="black"></a-torus>
+      <a-circle position="0 1 -7.5" radius="0.25" color="#808080" side="double"></a-circle>
+      <a-torus position="5 1 -7.5" radius="0.75" color="black"></a-torus>
+      <a-circle position="5 1 -7.5" radius="0.25" color="#808080" side="double"></a-circle>
+      <a-torus position="0 1 -2.25" radius="0.75" color="black"></a-torus>
+      <a-circle position="0 1 -2.25" radius="0.25" color="#808080" side="double"></a-circle>
+      <a-torus position="5 1 -2.25" radius="0.75" color="black"></a-torus>
+      <a-circle position="5 1 -2.25" radius="0.25" color="#808080" side="double"></a-circle>
+
+      <a-box position="2.5 1.5 -4.875" width="9" height="4.5" rotation="90 0 0" color="#8B5A2B"></a-box>
+      <a-box position="2.5 2.5 -4.875" width="2.5" height="2" depth="1" rotation="90 0 0" color="#8B5A2B" scale="2 2 2"></a-box>
+
+        
+      <a-box wireframe=true position="0 1 0" width="4" height="4" depth="2">
+      <a-box wireframe=true position="-1 2 -5" rotation="0 0 0">
+        <a-cylinder radius="0.2" height="4" rotation="0 0 45" color="#8B5A2B"></a-cylinder>
+        <a-cylinder radius="0.2" height="2" rotation="0 0 -45" position="-2 0.8 0" color="#8B5A2B"></a-cylinder>
+        <a-cylinder radius="0.1" height="1" rotation="0 0 60" position="-2.05 -0.19 0" color="#C0C0C0"></a-cylinder>
+        <a-cylinder radius="0.1" height="1.5" rotation="90 0 90" position="0.5 0.4 0" color="#C0C0C0"></a-cylinder>
+      </a-box>
+      <a-box wireframe=true position="-1 2 -5" rotation="0 1 0">
+        <a-cylinder radius="0.2" height="4" rotation="0 0 45" color="#8B5A2B"></a-cylinder>
+        <a-cylinder radius="0.2" height="2" rotation="0 0 90" position="0 -1.25 -1.75" color="#FF0000"></a-cylinder>
+        <a-cylinder radius="0.2" height="2" rotation="0 0 90" position="-0.1 -1.25 2" color="#FF0000"></a-cylinder>
+        <a-cylinder radius="0.2" height="2" rotation="0 0 -45" position="-2 0.8 0" color="#8B5A2B"></a-cylinder>
+        <a-cylinder radius="0.4" height="1" position="4 0.75 0" color="#FF8000"></a-cylinder>
+      </a-box>
+      <a-box wireframe=true position="6.1 0.5 -3.2" rotation="0 0 0">
+        <a-cylinder radius="0.25" height="2" rotation="0 0 90"></a-cylinder>
+        <a-box height="2" width="1.5" side="double" position="-3 0.6 0" color="#ADD8E6"></a-box>
+        <a-plane height="1" width="1" side="double" position="-2.5 1 0.8" color="#ADD8E6" rotation="0 50 0"></a-plane>
+      </a-box>
+      <a-box wireframe=true position="6.1 0.5 -6.5" rotation="0 0 0">
+        <a-cylinder radius="0.25" height="2" rotation="0 0 90" color="black"></a-cylinder>
+        <a-box height="2" width="1.5" side="double" position="-3 0.6 -0.05" color="#ADD8E6"></a-box>
+        <a-plane height="1" width="1" side="double" position="-2.5 1 -0.8" color="#ADD8E6" rotation="0 -45 0"></a-plane>
+        <a-cylinder radius="0.8" height="1" color="#C4A484" position="-0.8 0.3 1.6"></a-cylinder>
+      </a-box>
+
+      <a-box wireframe="true" position="5.1 1.8 -4.8" rotation="0 90 0">
+        <a-box width="3.2" height="1.2" depth="0.3" color="white" position="0 0 0"></a-box>
+        <a-box width="3.4" height="0.3" depth="0.4" color="#8B5A2B" position="0 0.6 0"></a-box>
+        <a-sphere radius="0.25" color="#4CAF50" position="-0.55 -0.1 0.15"></a-sphere>
+        <a-sphere radius="0.12" color="black" position="-0.55 -0.1 0.32"></a-sphere>
+        <a-sphere radius="0.25" color="#4CAF50" position="0.55 -0.1 0.15"></a-sphere>
+        <a-sphere radius="0.12" color="black" position="0.55 -0.1 0.32"></a-sphere>
+      </a-box>
+
+         
+      <a-box wireframe=true position="7 0.4 -4.8" rotation="0 90 0">
+        <a-box width="2.6" height="0.9" depth="0.2" color="#2B1B10" position="0 0 0"></a-box>
+        <a-box width="0.6" height="0.8" depth="0.25" color="#FFFFF0" position="-0.35 -0.05 0.1"></a-box>
+        <a-box width="0.6" height="0.8" depth="0.25" color="#FFFFF0" position="0.35 -0.05 0.1"></a-box>
+        <a-box width="2.8" height="0.2" depth="0.3" color="#8B5A2B" position="0 0.5 0.05"></a-box>
+      </a-box>
+
+        <a-plane src="realmater.png" width="3" height="1" side="double" position="-2.05 0.5 -4.8" rotation="0 90 0"></a-plane>
+        </a-box>
+
+      </a-box>
+</a-entity>
+
+
+<a-entity id="vehicle" position="-10 0.05 -20" rotation="0 180 0">
+   <a-box wireframe=true position="0 0 0" rotation="0 0 0">
+      <a-torus position="0 1 -7.5" radius="0.75" color="black"></a-torus>
+      <a-circle position="0 1 -7.5" radius="0.25" color="#808080" side="double"></a-circle>
+      <a-torus position="5 1 -7.5" radius="0.75" color="black"></a-torus>
+      <a-circle position="5 1 -7.5" radius="0.25" color="#808080" side="double"></a-circle>
+      <a-torus position="0 1 -2.25" radius="0.75" color="black"></a-torus>
+      <a-circle position="0 1 -2.25" radius="0.25" color="#808080" side="double"></a-circle>
+      <a-torus position="5 1 -2.25" radius="0.75" color="black"></a-torus>
+      <a-circle position="5 1 -2.25" radius="0.25" color="#808080" side="double"></a-circle>
+
+      <a-box position="2.5 1.5 -4.875" width="9" height="4.5" rotation="90 0 0" color="#8B5A2B"></a-box>
+      <a-box position="2.5 2.5 -4.875" width="2.5" height="2" depth="1" rotation="90 0 0" color="#8B5A2B" scale="2 2 2"></a-box>
+
+        
+      <a-box wireframe=true position="0 1 0" width="4" height="4" depth="2">
+      <a-box wireframe=true position="-1 2 -5" rotation="0 0 0">
+        <a-cylinder radius="0.2" height="4" rotation="0 0 45" color="#8B5A2B"></a-cylinder>
+        <a-cylinder radius="0.2" height="2" rotation="0 0 -45" position="-2 0.8 0" color="#8B5A2B"></a-cylinder>
+        <a-cylinder radius="0.1" height="1" rotation="0 0 60" position="-2.05 -0.19 0" color="#C0C0C0"></a-cylinder>
+        <a-cylinder radius="0.1" height="1.5" rotation="90 0 90" position="0.5 0.4 0" color="#C0C0C0"></a-cylinder>
+      </a-box>
+      <a-box wireframe=true position="-1 2 -5" rotation="0 1 0">
+        <a-cylinder radius="0.2" height="4" rotation="0 0 45" color="#8B5A2B"></a-cylinder>
+        <a-cylinder radius="0.2" height="2" rotation="0 0 90" position="0 -1.25 -1.75" color="#FF0000"></a-cylinder>
+        <a-cylinder radius="0.2" height="2" rotation="0 0 90" position="-0.1 -1.25 2" color="#FF0000"></a-cylinder>
+        <a-cylinder radius="0.2" height="2" rotation="0 0 -45" position="-2 0.8 0" color="#8B5A2B"></a-cylinder>
+        <a-cylinder radius="0.4" height="1" position="4 0.75 0" color="#FF8000"></a-cylinder>
+      </a-box>
+      <a-box wireframe=true position="6.1 0.5 -3.2" rotation="0 0 0">
+        <a-cylinder radius="0.25" height="2" rotation="0 0 90"></a-cylinder>
+        <a-box height="2" width="1.5" side="double" position="-3 0.6 0" color="#ADD8E6"></a-box>
+        <a-plane height="1" width="1" side="double" position="-2.5 1 0.8" color="#ADD8E6" rotation="0 50 0"></a-plane>
+      </a-box>
+      <a-box wireframe=true position="6.1 0.5 -6.5" rotation="0 0 0">
+        <a-cylinder radius="0.25" height="2" rotation="0 0 90" color="black"></a-cylinder>
+        <a-box height="2" width="1.5" side="double" position="-3 0.6 -0.05" color="#ADD8E6"></a-box>
+        <a-plane height="1" width="1" side="double" position="-2.5 1 -0.8" color="#ADD8E6" rotation="0 -45 0"></a-plane>
+        <a-cylinder radius="0.8" height="1" color="#C4A484" position="-0.8 0.3 1.6"></a-cylinder>
+      </a-box>
+
+      <a-box wireframe="true" position="5.1 1.8 -4.8" rotation="0 90 0">
+        <a-box width="3.2" height="1.2" depth="0.3" color="white" position="0 0 0"></a-box>
+        <a-box width="3.4" height="0.3" depth="0.4" color="#8B5A2B" position="0 0.6 0"></a-box>
+        <a-sphere radius="0.25" color="#4CAF50" position="-0.55 -0.1 0.15"></a-sphere>
+        <a-sphere radius="0.12" color="black" position="-0.55 -0.1 0.32"></a-sphere>
+        <a-sphere radius="0.25" color="#4CAF50" position="0.55 -0.1 0.15"></a-sphere>
+        <a-sphere radius="0.12" color="black" position="0.55 -0.1 0.32"></a-sphere>
+      </a-box>
+
+         
+      <a-box wireframe=true position="7 0.4 -4.8" rotation="0 90 0">
+        <a-box width="2.6" height="0.9" depth="0.2" color="#2B1B10" position="0 0 0"></a-box>
+        <a-box width="0.6" height="0.8" depth="0.25" color="#FFFFF0" position="-0.35 -0.05 0.1"></a-box>
+        <a-box width="0.6" height="0.8" depth="0.25" color="#FFFFF0" position="0.35 -0.05 0.1"></a-box>
+        <a-box width="2.8" height="0.2" depth="0.3" color="#8B5A2B" position="0 0.5 0.05"></a-box>
+      </a-box>
+
+        <a-plane src="realmater.png" width="3" height="1" side="double" position="-2.05 0.5 -4.8" rotation="0 90 0"></a-plane>
+        </a-box>
+
+      </a-box>
+</a-entity>
+      
+  <a-entity class="motel" position="15 -7.5 0">
+    <a-cone position="-5 8 0" radius-bottom="5" radius-top="0.8" height="16" color="#FFA500" side="double"></a-cone>
+    <a-cylinder radius="0.5" height="0.2" rotation="90 90 0" color="#9fd0ff" opacity="0.35" position="-7.25 10 1" side="double"></a-cylinder>
+    <a-box position="-7.25 8 0" width="3" height="2.4" depth="2" color="#ffffff" rotation="0 90 0"></a-box>
+    <a-cylinder position="-5 16.6 0" radius="0.04" height="1.4" color="#999999"></a-cylinder>
+    <a-cylinder position="-5 17 0" radius="0.04" height="1.8" rotation="0 90 90" color="#999999"></a-cylinder>
+    <a-cylinder position="-5 16.6 0" radius="0.04" height="1.3" rotation="0 90 90" color="#999999"></a-cylinder>
+  </a-entity>
+
+
+  <a-entity class="motel" position="15 -7.5 7">
+    <a-cone position="-5 8 0" radius-bottom="5" radius-top="0.8" height="16" color="#FFA500" side="double"></a-cone>
+    <a-cylinder radius="0.5" height="0.2" rotation="90 90 0" color="#9fd0ff" opacity="0.35" position="-7.25 10 1" side="double"></a-cylinder>
+    <a-box position="-7.25 8 0" width="3" height="2.4" depth="2" color="#ffffff" rotation="0 90 0"></a-box>
+    <a-cylinder position="-5 16.6 0" radius="0.04" height="1.4" color="#999999"></a-cylinder>
+    <a-cylinder position="-5 17 0" radius="0.04" height="1.8" rotation="0 90 90" color="#999999"></a-cylinder>
+    <a-cylinder position="-5 16.6 0" radius="0.04" height="1.3" rotation="0 90 90" color="#999999"></a-cylinder>
+  </a-entity>
+
+  <a-entity class="motel" position="15 -7.5 14">
+    <a-cone position="-5 8 0" radius-bottom="5" radius-top="0.8" height="16" color="#FFA500" side="double"></a-cone>
+    <a-cylinder radius="0.5" height="0.2" rotation="90 90 0" color="#9fd0ff" opacity="0.35" position="-7.25 10 1" side="double"></a-cylinder>
+    <a-box position="-7.25 8 0" width="3" height="2.4" depth="2" color="#ffffff" rotation="0 90 0"></a-box>
+    <a-cylinder position="-5 16.6 0" radius="0.04" height="1.4" color="#999999"></a-cylinder>
+    <a-cylinder position="-5 17 0" radius="0.04" height="1.8" rotation="0 90 90" color="#999999"></a-cylinder>
+    <a-cylinder position="-5 16.6 0" radius="0.04" height="1.3" rotation="0 90 90" color="#999999"></a-cylinder>
+  </a-entity>
+
+  <a-entity class="motel" position="-15 -7.5 0" rotation="0 180 0">
+    <a-cone position="-5 8 0" radius-bottom="5" radius-top="0.8" height="16" color="#FFA500" side="double"></a-cone>
+    <a-cylinder radius="0.5" height="0.2" rotation="90 90 0" color="#9fd0ff" opacity="0.35" position="-7.25 10 1" side="double"></a-cylinder>
+    <a-box position="-7.25 8 0" width="3" height="2.4" depth="2" color="#ffffff" rotation="0 90 0"></a-box>
+    <a-cylinder position="-5 16.6 0" radius="0.04" height="1.4" color="#999999"></a-cylinder>
+    <a-cylinder position="-5 17 0" radius="0.04" height="1.8" rotation="0 90 90" color="#999999"></a-cylinder>
+    <a-cylinder position="-5 16.6 0" radius="0.04" height="1.3" rotation="0 90 90" color="#999999"></a-cylinder>
+  </a-entity>
+
+  <a-entity class="motel" position="-15 -7.5 7" rotation="0 180 0">
+    <a-cone position="-5 8 0" radius-bottom="5" radius-top="0.8" height="16" color="#FFA500" side="double"></a-cone>
+    <a-cylinder radius="0.5" height="0.2" rotation="90 90 0" color="#9fd0ff" opacity="0.35" position="-7.25 10 1" side="double"></a-cylinder>
+    <a-box position="-7.25 8 0" width="3" height="2.4" depth="2" color="#ffffff" rotation="0 90 0"></a-box>
+    <a-cylinder position="-5 16.6 0" radius="0.04" height="1.4" color="#999999"></a-cylinder>
+    <a-cylinder position="-5 17 0" radius="0.04" height="1.8" rotation="0 90 90" color="#999999"></a-cylinder>
+    <a-cylinder position="-5 16.6 0" radius="0.04" height="1.3" rotation="0 90 90" color="#999999"></a-cylinder>
+  </a-entity>
+
+  <a-entity class="motel" position="-15 -7.5 14" rotation="0 180 0">
+    <a-cone position="-5 8 0" radius-bottom="5" radius-top="0.8" height="16" color="#FFA500" side="double"></a-cone>
+    <a-cylinder radius="0.5" height="0.2" rotation="90 90 0" color="#9fd0ff" opacity="0.35" position="-7.25 10 1" side="double"></a-cylinder>
+    <a-box position="-7.25 8 0" width="3" height="2.4" depth="2" color="#ffffff" rotation="0 90 0"></a-box>
+    <a-cylinder position="-5 16.6 0" radius="0.04" height="1.4" color="#999999"></a-cylinder>
+    <a-cylinder position="-5 17 0" radius="0.04" height="1.8" rotation="0 90 90" color="#999999"></a-cylinder>
+    <a-cylinder position="-5 16.6 0" radius="0.04" height="1.3" rotation="0 90 90" color="#999999"></a-cylinder>
+  </a-entity>
+
+
+  <a-entity class="gasplace" position="15 0 -20" rotation="0 270 0">
+    <a-box position="0 0.15 0" width="24" height="0.3" depth="10" color="#d9b27c"></a-box>
+    <a-box position="0 0.1 5.8" width="3" height="0.2" depth="1.6" color="#c9a06a"></a-box>
+    <a-box position="0 2.25 -4.85" width="24" height="3.9" depth="0.3" color="#f2e2b8"></a-box>
+    <a-box position="-11.85 2.25 0" width="0.3" height="3.9" depth="9.4" color="#f2e2b8"></a-box>
+    <a-box position="11.85 2.25 0" width="0.3" height="3.9" depth="9.4" color="#f2e2b8"></a-box>
+    <a-box position="0 0.75 4.85" width="24" height="0.9" depth="0.3" color="#d98a3d"></a-box>
+    <a-box position="0 2.7 4.85" width="24" height="3" depth="0.1" color="#8fb8c8" opacity="0.3" side="double"></a-box>
+    <a-box position="0 2 4.95" width="2.4" height="2.4" depth="0.1" color="#bfe3ff" opacity="0.15" side="double"></a-box>
+    <a-box position="-1.3 2 4.95" width="0.15" height="2.5" depth="0.15" color="#6b3d1a"></a-box>
+    <a-box position="1.3 2 4.95" width="0.15" height="2.5" depth="0.15" color="#6b3d1a"></a-box>
+    <a-box position="-12 2.7 4.85" width="0.25" height="3" depth="0.35" color="#E8913A"></a-box>
+    <a-box position="-8 2.7 4.85" width="0.25" height="3" depth="0.35" color="#E8913A"></a-box>
+    <a-box position="-4 2.7 4.85" width="0.25" height="3" depth="0.35" color="#E8913A"></a-box>
+    <a-box position="4 2.7 4.85" width="0.25" height="3" depth="0.35" color="#E8913A"></a-box>
+    <a-box position="8 2.7 4.85" width="0.25" height="3" depth="0.35" color="#E8913A"></a-box>
+    <a-box position="12 2.7 4.85" width="0.25" height="3" depth="0.35" color="#E8913A"></a-box>
+  
+    <a-box position="0 4.15 4.85" width="24" height="0.2" depth="0.35" color="#E8913A"></a-box>
+    <a-entity position="0 4.6 1.5" rotation="0 0 -3">
+      <a-box position="0 0 0" width="28" height="0.35" depth="14" color="#E8913A"></a-box>
+      <a-box position="0 -0.1 7.05" width="28" height="0.6" depth="0.15" color="#f0b060"></a-box>
+    </a-entity>
+    <a-cylinder position="-13 2.25 8" radius="0.12" height="4.5" color="#c97b3a"></a-cylinder>
+    <a-cylinder position="13 2.25 8" radius="0.12" height="4.2" color="#c97b3a"></a-cylinder>
+  </a-entity>
+
+  <a-entity class="gasplace" position="-25 0 9" rotation="0 90 0">
+    <a-box position="0 0.15 0" width="24" height="0.3" depth="10" color="#d9b27c"></a-box>
+    <a-box position="0 0.1 5.8" width="3" height="0.2" depth="1.6" color="#c9a06a"></a-box>
+    <a-box position="0 2.25 -4.85" width="24" height="3.9" depth="0.3" color="#f2e2b8"></a-box>
+    <a-box position="-11.85 2.25 0" width="0.3" height="3.9" depth="9.4" color="#f2e2b8"></a-box>
+    <a-box position="11.85 2.25 0" width="0.3" height="3.9" depth="9.4" color="#f2e2b8"></a-box>
+    <a-box position="0 0.75 4.85" width="24" height="0.9" depth="0.3" color="#d98a3d"></a-box>
+    <a-box position="0 2.7 4.85" width="24" height="3" depth="0.1" color="#8fb8c8" opacity="0.3" side="double"></a-box>
+    <a-box position="0 2 4.95" width="2.4" height="2.4" depth="0.1" color="#bfe3ff" opacity="0.15" side="double"></a-box>
+    <a-box position="-1.3 2 4.95" width="0.15" height="2.5" depth="0.15" color="#6b3d1a"></a-box>
+    <a-box position="1.3 2 4.95" width="0.15" height="2.5" depth="0.15" color="#6b3d1a"></a-box>
+    <a-box position="-12 2.7 4.85" width="0.25" height="3" depth="0.35" color="#E8913A"></a-box>
+    <a-box position="-8 2.7 4.85" width="0.25" height="3" depth="0.35" color="#E8913A"></a-box>
+    <a-box position="-4 2.7 4.85" width="0.25" height="3" depth="0.35" color="#E8913A"></a-box>
+    <a-box position="4 2.7 4.85" width="0.25" height="3" depth="0.35" color="#E8913A"></a-box>
+    <a-box position="8 2.7 4.85" width="0.25" height="3" depth="0.35" color="#E8913A"></a-box>
+    <a-box position="12 2.7 4.85" width="0.25" height="3" depth="0.35" color="#E8913A"></a-box>
+  
+    <a-box position="0 4.15 4.85" width="24" height="0.2" depth="0.35" color="#E8913A"></a-box>
+    <a-entity position="0 4.6 1.5" rotation="0 0 -3">
+      <a-box position="0 0 0" width="28" height="0.35" depth="14" color="#E8913A"></a-box>
+      <a-box position="0 -0.1 7.05" width="28" height="0.6" depth="0.15" color="#f0b060"></a-box>
+    </a-entity>
+    <a-cylinder position="-13 2.25 8" radius="0.12" height="4.5" color="#c97b3a"></a-cylinder>
+    <a-cylinder position="13 2.25 8" radius="0.12" height="4.2" color="#c97b3a"></a-cylinder>
+  </a-entity>
+
+
+  <a-entity class="building" position="-10 0 -22.5">
+    <a-entity class="wall">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="3 0 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="-3 0 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 0 -6">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 3 0">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="3 3 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="-3 3 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 3 -6">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+
+    <a-box width="6.2" height="0.1" depth="6.2" color="#888" position="0 0.05 -3"></a-box>
+    <a-box width="6.2" height="0.1" depth="6.2" color="#888" position="0 3 -3"></a-box>
+    <a-box width="6.6" height="0.25" depth="6.6" color="#555" position="0 6.12 -3"></a-box>
+  </a-entity>
+
+
+  <a-entity class="building" position="-10 0 -32.5">
+    <a-entity class="wall">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="3 0 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="-3 0 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 0 -6">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 3 0">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="3 3 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="-3 3 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 3 -6">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+
+    <a-entity class="wall" position="0 6 0">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="3 6 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="-3 6 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 6 -6">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+
+    <a-box width="6.2" height="0.1" depth="6.2" color="#888" position="0 0.05 -3"></a-box>
+    <a-box width="6.2" height="0.1" depth="6.2" color="#888" position="0 3 -3"></a-box>
+    <a-box width="6.2" height="0.1" depth="6.2" color="#888" position="0 6 -3"></a-box>
+    <a-box width="6.6" height="0.25" depth="6.6" color="#555" position="0 9.12 -3"></a-box>
+  </a-entity>
+
+  <a-entity class="building" position="-10 0 -42.5">
+    <a-entity class="wall">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="3 0 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="-3 0 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 0 -6">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 3 0">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="3 3 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="-3 3 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 3 -6">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+
+    <a-entity class="wall" position="0 6 0">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="3 6 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="-3 6 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 6 -6">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+
+    <a-box width="6.2" height="0.1" depth="6.2" color="#888" position="0 0.05 -3"></a-box>
+    <a-box width="6.2" height="0.1" depth="6.2" color="#888" position="0 3 -3"></a-box>
+    <a-box width="6.2" height="0.1" depth="6.2" color="#888" position="0 6 -3"></a-box>
+    <a-box width="6.6" height="0.25" depth="6.6" color="#555" position="0 9.12 -3"></a-box>
+  </a-entity>
+
+  <a-entity class="building" position="-20 0 -22.5">
+    <a-entity class="wall">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="3 0 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="-3 0 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 0 -6">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 3 0">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="3 3 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="-3 3 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 3 -6">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+
+    <a-box width="6.2" height="0.1" depth="6.2" color="#888" position="0 0.05 -3"></a-box>
+    <a-box width="6.2" height="0.1" depth="6.2" color="#888" position="0 3 -3"></a-box>
+    <a-box width="6.6" height="0.25" depth="6.6" color="#555" position="0 6.12 -3"></a-box>
+  </a-entity>
+
+   <a-entity class="building" position="-30 0 -22.5">
+    <a-entity class="wall">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="3 0 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="-3 0 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 0 -6">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 3 0">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="3 3 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" rotation="0 90 0" position="-3 3 -3">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+    <a-entity class="wall" position="0 3 -6">
+      <a-box width="2" height="3" depth="0.1" position="-2 1.5 0"></a-box>
+      <a-box width="2" height="3" depth="0.1" position="2 1.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 0.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" position="0 2.5 0"></a-box>
+      <a-box width="2" height="1" depth="0.1" color="blue" opacity="0.2" position="0 1.5 0"></a-box>
+    </a-entity>
+
+    <a-box width="6.2" height="0.1" depth="6.2" color="#888" position="0 0.05 -3"></a-box>
+    <a-box width="6.2" height="0.1" depth="6.2" color="#888" position="0 3 -3"></a-box>
+    <a-box width="6.6" height="0.25" depth="6.6" color="#555" position="0 6.12 -3"></a-box>
+  </a-entity>
+ 
+      
+      <a-sky src="desert.jpg" ></a-sky>
+      <a-plane src="sand.jpg" position="0 0 -4" rotation="-90 0 0" width="100" height="100" repeat="20 10"></a-plane>
+      <a-plane src="road.png" position="0 0.05 -4" rotation="-90 0 0" width="10" height="100" repeat="1 3"></a-plane>
+      <a-plane src="road.png" position="-27.5 0.05 -15" rotation="90 90 0" width="10" height="45" side="double"></a-plane>
+      <a-entity id="rig" position="0 0.5 10">
+  <a-camera></a-camera>
+</a-entity>
+    </a-scene>
+  </body>
+</html>
