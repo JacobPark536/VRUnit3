@@ -8,15 +8,25 @@ window.addEventListener("DOMContentLoaded",function() {
   rocket.obj.setAttribute("scale", {x:5, y:5, z:5});
   rocket.dy = 0.1;   
 
-  let cones = new CozyCones(-40, 0, -12);
-  cones.obj.setAttribute("rotation", {x:0, y:90, z:0});
+  let cones = new CozyCones(-42, 0, -12);
   cones.obj.setAttribute("scale", {x:4, y:4, z:4});
+  cones.obj.setAttribute("rotation", {x:0, y:90, z:0});
 
-  let tires = new TireShop(-17, 0, 30);
-  tires.obj.setAttribute("rotation", {x:0, y:0, z:0});
+  let tires = new TireShop(26, 0, 0);
+  tires.obj.setAttribute("rotation", {x:0, y:-90, z:0});
 
-  let cafe = new Cafe(15, 0, 30);
+  let cafe = new Cafe(34, 0, -32);
   cafe.obj.setAttribute("rotation", {x:0, y:-90, z:0});
+
+  new Wall(0, -55, 104, 2);   
+  new Wall(0, 47, 104, 2);     
+  new Wall(-51, -4, 2, 104);   
+  new Wall(51, -4, 2, 104);   
+
+  new Tower(-51, -55);
+  new Tower(51, -55);
+  new Tower(-51, 47);
+  new Tower(51, 47);
 
   for(let i = 0; i < 20; i++){
     let x = rnd(-40,40);

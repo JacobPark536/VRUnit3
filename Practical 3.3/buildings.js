@@ -1,4 +1,3 @@
-// Cozy Cone Motel: a row of orange cones
 class CozyCones{
   constructor(x,y,z){
     this.obj = document.createElement("a-entity");
@@ -100,7 +99,6 @@ class Cafe{
       this.obj.append(win);
     }
 
-    // sign on a pole (just a pink board, no words)
     let pole = document.createElement("a-cylinder");
     pole.setAttribute("position", {x:0, y:3.5, z:3});
     pole.setAttribute("radius", 0.1);
@@ -118,6 +116,55 @@ class Cafe{
 
     this.obj.setAttribute("scale", {x:2, y:2, z:2});
     this.obj.setAttribute("position", {x:x, y:y, z:z});
+    scene.append(this.obj);
+  }
+}
+
+class Wall{
+  constructor(x,z,width,depth){
+    this.obj = document.createElement("a-entity");
+
+    let wall = document.createElement("a-box");
+    wall.setAttribute("position", {x:0, y:20, z:0});
+    wall.setAttribute("width", width);
+    wall.setAttribute("height", 40);
+    wall.setAttribute("depth", depth);
+    wall.setAttribute("color", "gray");
+    this.obj.append(wall);
+
+    let cap = document.createElement("a-box");
+    cap.setAttribute("position", {x:0, y:40.5, z:0});
+    cap.setAttribute("width", width + 1);
+    cap.setAttribute("height", 1);
+    cap.setAttribute("depth", depth + 1);
+    cap.setAttribute("color", "lightgray");
+    this.obj.append(cap);
+
+    this.obj.setAttribute("position", {x:x, y:0, z:z});
+    scene.append(this.obj);
+  }
+}
+
+class Tower{
+  constructor(x,z){
+    this.obj = document.createElement("a-entity");
+
+    let body = document.createElement("a-cylinder");
+    body.setAttribute("position", {x:0, y:25, z:0});
+    body.setAttribute("radius", 4);
+    body.setAttribute("height", 50);
+    body.setAttribute("color", "darkgray");
+    this.obj.append(body);
+
+    let roof = document.createElement("a-cone");
+    roof.setAttribute("position", {x:0, y:54, z:0});
+    roof.setAttribute("radius-bottom", 5);
+    roof.setAttribute("radius-top", 0);
+    roof.setAttribute("height", 8);
+    roof.setAttribute("color", "dimgray");
+    this.obj.append(roof);
+
+    this.obj.setAttribute("position", {x:x, y:0, z:z});
     scene.append(this.obj);
   }
 }
