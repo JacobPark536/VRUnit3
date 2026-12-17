@@ -12,11 +12,11 @@ window.addEventListener("DOMContentLoaded",function() {
   cones.obj.setAttribute("scale", {x:4, y:4, z:4});
   cones.obj.setAttribute("rotation", {x:0, y:90, z:0});
 
-  let tires = new TireShop(26, 0, 0);
-  tires.obj.setAttribute("rotation", {x:0, y:-90, z:0});
+  let tires = new TireShop(20, 0, 25);
+  tires.obj.setAttribute("rotation", {x:0, y:180, z:0});
 
-  let cafe = new Cafe(34, 0, -32);
-  cafe.obj.setAttribute("rotation", {x:0, y:-90, z:0});
+  let cafe = new Cafe(-15, 0, 35);
+  cafe.obj.setAttribute("rotation", {x:0, y:90, z:0});
 
   new Wall(0, -55, 104, 2);   
   new Wall(0, 47, 104, 2);     
